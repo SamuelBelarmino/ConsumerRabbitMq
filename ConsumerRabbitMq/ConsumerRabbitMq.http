@@ -1,0 +1,6 @@
+@ConsumerRabbitMq_HostAddress = http://localhost:5139
+
+GET {{ConsumerRabbitMq_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
